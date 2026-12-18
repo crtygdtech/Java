@@ -1,3 +1,3 @@
-Decoding this encode that is from letters to numbers you just have to figure out the pattern of the alphabet. 
+Decoding this encode that is from letters to box drawing you just have to figure out how to know which one is which for each letter. 
 Once you find out the pattern it would make alot of sense and it would make sense what you are reading right now. 
-The amount of letters in the aphabet is the numbers corresponding to each letter so that would be the pattern when you figure out how to decode this message.
+The box drawing should resemble a little each letter aphabet so there is a corresponding box drawing to each letter so that the message is secret and not easy to figure out how to decode this message.

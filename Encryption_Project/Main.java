@@ -62,10 +62,6 @@ class Main {
     sub[23] = '24';
     sub[24] = '25';
     sub[25] = '26';
-  }
-
-    print(indexOf('b',sub));
-    print(indexOf('26',sub2));
     
     String file = Input.readFile("Original.txt");
     String encodedMsg = subEncryption(file,sub,sub2);
@@ -101,9 +97,6 @@ class Main {
       }
     }
     return -1;
-  }
-  int randInt(int lower, int upper){
-    int range = upper - lower;
-    return (int)(Math.random()*range+lower);
-  }
+  }  
+}
 
