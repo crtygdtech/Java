@@ -1,3 +1,1 @@
-decoding this encode that is from letters to box drawing you just have to figure out how to know which one is which for each letter. 
-once you find out the pattern it would make alot of sense and it would make sense what you are reading right now. 
-the box drawing should resemble a little each letter aphabet so there is a corresponding box drawing to each letter so that the message is secret and not easy to figure out how to decode this message.
+decoding this encode that is from letters to box drawing you just have to figure out which is for each letter. 
