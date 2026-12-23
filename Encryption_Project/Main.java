@@ -36,38 +36,40 @@ class Main {
     sub[25] = 'z';
     
     char[] sub2 = new char[26];
-    sub[0] = '\u2501';
-    sub[1] = '\u2502';
-    sub[2] = '\u2504';
-    sub[3] = '\u250C';
-    sub[4] = '\u2510';
-    sub[5] = '\u2555';
-    sub[6] = '\u2511';
-    sub[7] = '\u2518';
-    sub[8] = '\u250A';
-    sub[9] = '\u2519';
-    sub[10] = '\u251C';
-    sub[11] = '\u2514';
-    sub[12] = '\u2565';
-    sub[13] = '\u252F';
-    sub[14] = '\u2547';
-    sub[15] = '\u2556';
-    sub[16] = '\u2560';
-    sub[17] = '\u2557';
-    sub[18] = '\u2573';
-    sub[19] = '\u256C';
-    sub[20] = '\u2570';
-    sub[21] = '\u256D';
-    sub[22] = '\u255A';
-    sub[23] = '\u2553';
-    sub[24] = '\u2551';
-    sub[25] = '\u2575';
+    sub2[0] = '\u2501';
+    sub2[1] = '\u2502';
+    sub2[2] = '\u2504';
+    sub2[3] = '\u250C';
+    sub2[4] = '\u2510';
+    sub2[5] = '\u2555';
+    sub2[6] = '\u2511';
+    sub2[7] = '\u2518';
+    sub2[8] = '\u250A';
+    sub2[9] = '\u2519';
+    sub2[10] = '\u251C';
+    sub2[11] = '\u2514';
+    sub2[12] = '\u2565';
+    sub2[13] = '\u252F';
+    sub2[14] = '\u2547';
+    sub2[15] = '\u2556';
+    sub2[16] = '\u2560';
+    sub2[17] = '\u2557';
+    sub2[18] = '\u2573';
+    sub2[19] = '\u256C';
+    sub2[20] = '\u2570';
+    sub2[21] = '\u256D';
+    sub2[22] = '\u255A';
+    sub2[23] = '\u2553';
+    sub2[24] = '\u2551';
+    sub2[25] = '\u2575';
     
     String file = Input.readFile("Original.txt");
     String encodedMsg = subEncryption(file,sub,sub2);
+    print(encodedMsg);
     Input.writeFile("Encode.txt",encodedMsg);
 
     String decodedMsg = subEncryption(encodedMsg, sub2, sub);
+    print(decodedMsg);
     Input.writeFile("Decode.txt", decodedMsg);
     
     

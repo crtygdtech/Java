@@ -1,0 +1,1 @@
+this encode that is from letters to box drawing you just have to figure out which is for each letter. 
